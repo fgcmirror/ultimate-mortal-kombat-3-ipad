@@ -1,0 +1,20 @@
+--2026-05-03 15:04:21--  https://web.archive.org/web/20131203010942id_/http://www.ea.com/au/ultimate-mortal-kombat-3-ipad
+Resolving web.archive.org (web.archive.org)... 207.241.237.3
+Connecting to web.archive.org (web.archive.org)|207.241.237.3|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘/Users/paulomanrique/Code/fgcmirror/sites/ultimate-mortal-kombat-3-ipad/.cache/wget/web.archive.org/web/20131203010942id_/http:/www.ea.com/au/ultimate-mortal-kombat-3-ipad’
+
+     0K .......... .......... .......... .......               5.39M=0.007s
+
+Last-modified header missing -- time-stamps turned off.
+2026-05-03 15:04:22 (5.39 MB/s) - ‘/Users/paulomanrique/Code/fgcmirror/sites/ultimate-mortal-kombat-3-ipad/.cache/wget/web.archive.org/web/20131203010942id_/http:/www.ea.com/au/ultimate-mortal-kombat-3-ipad’ saved [38286]
+
+--2026-05-03 15:04:23--  https://web.archive.org/web/20131203010942id_/http://www.ea.com/au/'+EA.gusSettings.ssoEndpoint+'%5C/connectsdk%5C/connect.js?env='+EA.gusSettings.environment+'
+Reusing existing connection to web.archive.org:443.
+HTTP request sent, awaiting response... 404 NOT FOUND
+2026-05-03 15:04:24 ERROR 404: NOT FOUND.
+
+FINISHED --2026-05-03 15:04:24--
+Total wall clock time: 2.7s
+Downloaded: 1 files, 37K in 0.007s (5.39 MB/s)

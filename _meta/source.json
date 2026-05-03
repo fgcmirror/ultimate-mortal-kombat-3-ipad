@@ -1,0 +1,414 @@
+{
+  "slug": "ultimate-mortal-kombat-3-ipad",
+  "title": "Ultimate Mortal Kombat 3 (iPad)",
+  "category": "official-game",
+  "original_url": "http://www.ea.com/au/ultimate-mortal-kombat-3-ipad",
+  "original_host": "www.ea.com",
+  "original_scope": "/au/",
+  "capture_mode": "wayback",
+  "primary_snapshot": "20131203010942",
+  "primary_snapshot_url": "https://web.archive.org/web/20131203010942id_/http://www.ea.com/au/ultimate-mortal-kombat-3-ipad",
+  "live_fetched_at": null,
+  "complementary_snapshots": [
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/favicon.ico"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Resources/Others/apple-touch-icon-57x57-precomposed.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FeaturedGame/red-alert-ipad-thumb.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Backgrounds/ultimate-mortal-kombat-3-ipad-bg-sm.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot05_R2_656x369.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/red-alert-ipad-logo.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FeaturedGame/anz_mirrors-edge-thumb.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot02_R2_656x369.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/459cb1dc4fa76b8c3948dfa4933b8890.css"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/ff69c0536099f6bcf799c083248bdcba.css"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/TrustELogoUS.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Resources/Others/apple-touch-icon-114x114-precomposed.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/9122966e53a104143009b2c2bd0471f6.js"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot01_R2_656x369.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/skin/basiq/css/font-locator-klavika.css"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/anz_mirrors-edge-logo.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Resources/Image/FeaturedGame/DS_IOS_298x168_new.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/fonts.ea.com/ipn3tud.js"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/PromoImage/mortal-kombat-promo.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/Dead-Space-iphone-ipad-logo-480x100.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/FullImageLogo/ultimate-mortal-kombat-3-ipad-logo.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot03_R2_656x369.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Resources/Others/apple-touch-icon-144x144-precomposed.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot04_R2_656x369.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Resources/Others/apple-touch-icon-72x72-precomposed.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/bg-v.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/breadcrumbs-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/header-nav-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/header-logo-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/logo.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/menu-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/menu-arrow.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/navigation-link-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/header-nav-bg-cap.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-search.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/logo-ea-footer.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-play-small-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-play-large-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/icon-secure-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-email-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-close-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-comment-replies-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-video-play-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/link-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/checkbox-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/modal-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/input-text-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/radio-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/selectmenu-1-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/selectmenu-2-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/tooltip-close-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/tooltip-pointer.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/ajax-loader.gif"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-controls-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-controls-buffer-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-controls-mute-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/video-controls-volume-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/country-selector-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/flag-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/home-origin-header-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/btn-hero-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/home-features-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/home-bullet-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/game-menu-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/carousel-pagination-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/bullet.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/flagbg-sprite.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/filter-result-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/filter-menu-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/ajax-loader-pagintation.gif"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/news-pagination-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/watermark-band.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/comment-rating-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/post-comment-login-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/grid-list-toggle-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/media-pagination-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/modal-arrow.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/modal-btn-bg.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/ui/1377639747/skin/basiq/img/modal-btn-sprite.png"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/aa9b219f67624074aa6ae611eb06bda0.js"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images/e22769764a635310VgnVCM2000001165140aRCRD.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "media.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images/011769764a635310VgnVCM2000001165140aRCRD.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images/69b669764a635310VgnVCM2000001165140aRCRD.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images/a9f669764a635310VgnVCM2000001165140aRCRD.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "images/baa669764a635310VgnVCM2000001165140aRCRD.html"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/467de812a5a7c9223b1391aa18f61ae1.css"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/a1338ef4cb3e9629180fd7ced30d0c80.js"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot01_R2_162x115.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot04_R2_162x115.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot02_R2_162x115.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-static.ea.com/atlas/sw-combine/1377639747/89ef7d0c341b89818fb99427a58bacfc.css"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot05_R2_162x115.jpg"
+    },
+    {
+      "ts": "20131203010942",
+      "asset": "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot03_R2_162x115.jpg"
+    }
+  ],
+  "missing_assets": [],
+  "captured_at": "2026-05-03T13:04:24.477695Z",
+  "tool": "wget",
+  "scope_notes": "",
+  "notes": "",
+  "substituted_assets": {
+    "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot01_R2.jpg": "fallback to UMK3-IPH_EN_656x369_Screenshot01_R2_656x369.jpg (full-res _R2.jpg never archived by IA except Screenshot01 at a single snapshot; gallery detail page link substituted with the medium thumb we have)",
+    "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot02_R2.jpg": "fallback to UMK3-IPH_EN_656x369_Screenshot02_R2_656x369.jpg (full-res _R2.jpg never archived by IA except Screenshot01 at a single snapshot; gallery detail page link substituted with the medium thumb we have)",
+    "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot03_R2.jpg": "fallback to UMK3-IPH_EN_656x369_Screenshot03_R2_656x369.jpg (full-res _R2.jpg never archived by IA except Screenshot01 at a single snapshot; gallery detail page link substituted with the medium thumb we have)",
+    "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot04_R2.jpg": "fallback to UMK3-IPH_EN_656x369_Screenshot04_R2_656x369.jpg (full-res _R2.jpg never archived by IA except Screenshot01 at a single snapshot; gallery detail page link substituted with the medium thumb we have)",
+    "_ext/web-vassets.ea.com/Assets/Richmedia/Image/Screenshots/UMK3-IPH_EN_656x369_Screenshot05_R2.jpg": "fallback to UMK3-IPH_EN_656x369_Screenshot05_R2_656x369.jpg (full-res _R2.jpg never archived by IA except Screenshot01 at a single snapshot; gallery detail page link substituted with the medium thumb we have)"
+  }
+}
